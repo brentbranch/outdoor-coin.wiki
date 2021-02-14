@@ -1,0 +1,2 @@
+Welcome to the outdoor-coin wiki!
+A new platform for using digital currency to purchase anything to do with the outdoors no markups or transaction fees for using digital currency on goods so spend your digital currency dollar for dollar minus the blockchain miners fees 
